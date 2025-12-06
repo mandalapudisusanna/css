@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<style>
+    body
+{
+  background-color:#9edffc ;
+}
+h4
+{
+  text-align:center;
+  font-family:verdana;
+  color:#bb3636;
+  font-weight:200;
+  word-spacing:10px;
+  letter-spacing:4px;
+  font-weight:bold;
+  text-shadow:2px 2px 2px;
+  
+}
+.sh
+{
+  text-transform:uppercase;
+  background-color:blue;
+  color:yellow;
+  font-weight:bolder;
+  text-shadow:1px 1px 1px;
+  width:300px;
+  text-align:center;
+}
+.ps
+{
+  text-align:justify;
+  font-family:Calibri;
+  line-height:20px;
+  font-weight:bolder;
+}
+</style>
+</head>
+<body>
+    <h4>COMPUTER FUNDAMENTALS</h4>
+
+<p class="sh">Computer:</p>
+<p class="ps"> Computer is an electronic device which is used to do both arithmetical and logical operations. THe word computer is derived fromt the Greek word compute which means to calculate</p>
+
+<p class="sh">Characteristics Of Computer</p>
+
+<pre>
+
+1. Speed
+2. Accuracy
+3. Deligence
+4. IQ
+5. VERSATILITY
+6. STORAGE
+7. FEELINGS
+</p>
+</pre>
+</body>
+<html>
+    
